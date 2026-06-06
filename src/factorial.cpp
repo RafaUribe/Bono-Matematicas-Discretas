@@ -1,0 +1,13 @@
+#include "factorial.h"
+
+unsigned long long factorial(int n)
+{
+    unsigned long long resultado = 1;
+
+    for(int i = 2; i <= n; i++)
+    {
+        resultado *= i;
+    }
+
+    return resultado;
+}

@@ -1,0 +1,104 @@
+PRUEBAS MODULO DE COMBINACIONES
+
+Prueba 1
+Entrada:
+n = 5
+r = 2
+
+Salida esperada:
+C(5,2) = 10
+
+Verificacion de identidad:
+C(5,2) = 10
+C(5,3) = 10
+Identidad verificada correctamente.
+
+Fila 5 del Triangulo de Pascal:
+1 5 10 10 5 1 
+
+Resultado:
+Correcto
+
+--------------------------------------------------
+
+Prueba 2
+Entrada:
+n = 10
+r = 4
+
+Salida esperada:
+C(10,4) = 210
+
+Verificacion de identidad:
+C(10,4) = 210
+C(10,6) = 210
+Identidad verificada correctamente.
+
+Fila 10 del Triangulo de Pascal:
+1 10 45 120 210 252 210 120 45 10 1 
+
+Resultado:
+Correcto
+
+--------------------------------------------------
+
+Prueba 3
+Entrada:
+n = 20
+r = 5
+
+Salida esperada:
+C(20,5) = 15504
+
+Verificacion de identidad:
+C(20,5) = 15504
+C(20,15) = 15504
+Identidad verificada correctamente.
+
+Fila 20 del Triangulo de Pascal:
+1 20 190 1140 4845 15504 38760 77520 125970 167960 184756 167960 125970 77520 38760 15504 4845 1140 190 20 1 
+
+Resultado:
+Correcto
+
+--------------------------------------------------
+
+Prueba 4
+Entrada:
+n = 8
+r = 0
+
+Salida esperada:
+C(8,0) = 1
+
+Verificacion de identidad:
+C(8,0) = 1
+C(8,8) = 1
+Identidad verificada correctamente.
+
+Fila 8 del Triangulo de Pascal:
+1 8 28 56 70 56 28 8 1 
+
+Resultado:
+Correcto
+
+--------------------------------------------------
+
+Prueba 5
+Entrada:
+n = 8
+r = 8
+
+Salida esperada:
+C(8,8) = 1
+
+Verificacion de identidad:
+C(8,8) = 1
+C(8,0) = 1
+Identidad verificada correctamente.
+
+Fila 8 del Triangulo de Pascal:
+1 8 28 56 70 56 28 8 1 
+
+Resultado:
+Correcto

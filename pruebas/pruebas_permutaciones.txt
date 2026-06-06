@@ -1,0 +1,79 @@
+PRUEBAS MODULO DE PERMUTACIONES
+
+Prueba 1
+Entrada:
+n = 5
+r = 2
+
+Salida esperada:
+Factorial de n = 120
+
+P(5,2) = 20
+
+Procedimiento:
+P(5,2) = 5! / (3)!
+
+Resultado:
+Correcto
+
+--------------------------------------------------
+
+Prueba 2
+Entrada:
+n = 10
+r = 3
+
+Salida esperada:
+Factorial de n = 3628800
+
+P(10,3) = 720
+
+Procedimiento:
+P(10,3) = 10! / (7)!
+
+Resultado:
+Correcto
+
+--------------------------------------------------
+
+Prueba 3
+Entrada:
+n = 20
+r = 5
+
+Salida esperada:
+P(20,5) = 1860480
+
+Resultado:
+Correcto
+
+--------------------------------------------------
+
+Prueba 4
+Entrada:
+n = 7
+r = 0
+
+Salida esperada:
+Factorial de n = 5040
+
+P(7,0) = 1
+
+Procedimiento:
+P(7,0) = 7! / (7)!
+
+Resultado:
+Correcto
+
+--------------------------------------------------
+
+Prueba 5
+Entrada:
+n = 5
+r = 8
+
+Salida esperada:
+Error de validación
+
+Resultado:
+Correcto
