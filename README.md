@@ -2,11 +2,12 @@
 
 ## Universidad Nacional de Colombia
 
-**Asignatura:** Matemáticas Discretas I
-**Docente:** Jhoan Sebastian Tenjo García
-**Estudiante:** Rafael Uribe
-**Lenguaje:** C++
-**Segundo Corte**
+**Asignatura:** Matemáticas Discretas I  
+**Docente:** Jhoan Sebastian Tenjo García  
+**Estudiante:** Rafael Uribe  
+**Lenguaje:** C++  
+**IDE:** Visual Studio Code  
+**Segundo Corte**  
 
 ---
 
@@ -149,7 +150,7 @@ O(1)
 
 # Compilación
 
-Desde la carpeta raíz del proyecto ejecutar:
+Desde la carpeta raíz del proyecto ejecutar en la terminal de Visual Studio Code:
 
 ```bash
 g++ src/main.cpp src/factorial.cpp src/permutaciones.cpp src/combinaciones.cpp src/utilidades.cpp -o bono.exe
@@ -159,7 +160,7 @@ g++ src/main.cpp src/factorial.cpp src/permutaciones.cpp src/combinaciones.cpp s
 
 # Ejecución
 
-Windows:
+Desde la carpeta raíz del proyecto ejecutar en la terminal de Visual Studio Code:
 
 ```bash
 .\bono.exe
@@ -200,6 +201,12 @@ Las capturas de pantalla de las pruebas realizadas se encuentran en la carpeta:
 ```text
 evidencias/
 ```
+
+---
+
+# Ejecución del programa
+
+![Ejecución](evidencias/Evidencia%201.JPG)
 
 ---
 
